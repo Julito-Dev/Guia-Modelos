@@ -19,11 +19,6 @@ public class RoboPet implements RobotPetInt{
     }
 
     @Override 
-    public String mostrarCaracteristicas(){
-        return "Nombre: " + this.Nombre + ", Poder: " + this.Poder + ", Energia: " + this.Energia;
-    }
-
-    @Override 
     public String descripcion(){ // Entiendo que este metodo concatena el String que muestra la habilidad de la mascota (No una descripcion de ella)
         return "";
     }
@@ -31,5 +26,10 @@ public class RoboPet implements RobotPetInt{
     @Override 
     public int poder(){  // Este metodo si concatena el poder numerico
         return Poder;
+    }
+
+    @Override
+    public int energia(){
+        return Energia;
     }
 }
