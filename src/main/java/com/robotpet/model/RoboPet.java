@@ -25,7 +25,7 @@ public class RoboPet implements RobotPetInt{
 
     @Override 
     public String descripcion(){ // Entiendo que este metodo concatena el String que muestra la habilidad de la mascota (No una descripcion de ella)
-        return "Mascota Robot base, sin habilidades.";
+        return "";
     }
 
     @Override 
