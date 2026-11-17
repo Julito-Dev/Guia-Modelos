@@ -1,9 +1,10 @@
 package main.java.com.robotpet;
 
 import java.util.Scanner;
-
 import main.java.com.robotpet.model.AlasHolograficas;
 import main.java.com.robotpet.model.ArmaduraInteligente;
+import main.java.com.robotpet.model.CanonLaser;
+import main.java.com.robotpet.model.EscudoEnergia;
 import main.java.com.robotpet.model.RoboPet;
 import main.java.com.robotpet.model.RobotPetInt;
 
@@ -97,6 +98,8 @@ public class Main {
         System.out.println("\nHabilidades disponibles:");
         System.out.println("1. Alas Holograficas (+20 poder)");
         System.out.println("2. Armadura Inteligente (+30 Energia)");
+        System.out.println("3. Cañon Laser (+50 poder)");
+        System.out.println("4. Escudo de Energia (+15 Energia)");
         System.out.println("0. Volver");
         System.out.print("Opcion: ");
         int opcion = leerEntero();
@@ -104,6 +107,8 @@ public class Main {
         switch (opcion) {
             case 1 -> mascota = new AlasHolograficas(mascota);
             case 2 -> mascota = new ArmaduraInteligente(mascota);
+            case 3 -> mascota = new CanonLaser(mascota);
+            case 4 -> mascota = new EscudoEnergia(mascota);
             case 0 -> {
                 return;
             }
@@ -112,7 +117,7 @@ public class Main {
                 return;
             }
         }
-        System.out.println("Habilidad agregada. Poder actual: " + mascota.poder());
+        System.out.println("Habilidad agregada. Poder actual: " + mascota.poder() + " | Energia actual: " + mascota.energia());
     }
 
     private static int leerEntero() {
